@@ -5,6 +5,8 @@ Developed by: Iman Shirani
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyQt6](https://img.shields.io/badge/GUI-PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=flat-square)
+[![Downloads](https://img.shields.io/github/downloads/imanshirani/Espadan-DTF-Studio/total?label=downloads&color=red)](https://github.com/imanshirani/Espadan-DTF-Studio/releases/latest)
+
 
 A professional, standalone Halftone Generator meticulously designed for **Direct-to-Film (DTF)** and Screen Printing pipelines. Built with a modular architecture in Python, this tool bridges the gap between raw designs and RIP software by providing advanced rasterization, soft black knockouts, and custom halftone shapes without the need for expensive commercial plugins.
 
